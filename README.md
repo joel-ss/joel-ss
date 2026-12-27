@@ -13,7 +13,7 @@ nube y redes, y automatizar lo que me toca hacer dos veces.
   <tr>
     <td width="50%" valign="top">
       <h4>🎓 DRACS Hybrid</h4>
-      <p>GLPI en alta disponibilidad en AWS, conectado por VPN a un Proxmox. Proyecto final de ASIX, en grupo.</p>
+      <p>GLPI con Auto Scaling en dos zonas de AWS, conectado por VPN a un Proxmox. Proyecto final de ASIX, en grupo.</p>
       <p><em>Mi parte: toda la infraestructura de AWS.</em></p>
       <p>
         <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&amp;logo=terraform&amp;logoColor=white" alt="Terraform" />
@@ -26,7 +26,7 @@ nube y redes, y automatizar lo que me toca hacer dos veces.
     <td width="50%" valign="top">
       <h4>☁️ CI/CD en AWS</h4>
       <p>Abres una PR y te comenta el plan. Haces merge y se despliega solo. Trabajo en grupo.</p>
-      <p><em>Mi parte: el clúster EKS y la app de demo.</em></p>
+      <p><em>Mi parte: la VPC y el clúster EKS, la app de demo y el workflow que la despliega.</em></p>
       <p>
         <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
