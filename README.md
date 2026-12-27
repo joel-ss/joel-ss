@@ -1,66 +1,69 @@
-> ☁️ Cloud · AWS · Infraestructura como Código
+# Hola, soy Joel 👋
+
+> ☁️ Cloud · Sistemas · Infraestructura como Código
 
 ```hcl
 module "joel" {
   role      = "IT Technician @ AD Systems"
-  education = "Técnico Superior en Sistemas (CFGS ASIX)"
-  focus     = ["AWS", "Terraform", "IaC"]
-  learning  = ["Kubernetes (EKS)", "CI/CD"]
+  education = ["CFGS ASIX", "Ingeniería Informática @ FIB-UPC (en curso)"]
+  location  = "Barcelona"
+  focus     = ["AWS", "Terraform", "Microsoft 365", "Windows Server"]
 }
 ```
 
-Me interesan las arquitecturas en la nube y automatizar infraestructura con
-Terraform. Aquí recojo los proyectos en los que he ido trabajando, sobre todo
-en el ecosistema de **AWS**.
-
----
-
-### 🛠️ Tecnologías y herramientas
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Packer](https://img.shields.io/badge/Packer-02A8EF?style=for-the-badge&logo=packer&logoColor=white)
+De día administro sistemas para varios clientes: Microsoft 365, dominios
+Windows, redes y servidores. Por las tardes estudio Ingeniería Informática en la
+FIB. Lo que más me gusta es automatizar infraestructura en la nube con
+**Terraform**, y aquí están los proyectos en los que lo he puesto en práctica.
 
 ---
 
 ### 📌 Proyectos destacados
 
-**☁️ CI/CD con Terraform y GitHub Actions** — [Proyecto-Cloud/CI-CD-amb-Terraform-i-GitHub-Actions](https://github.com/Proyecto-Cloud/CI-CD-amb-Terraform-i-GitHub-Actions)
-Trabajo final de la asignatura de Cloud (grupal). Pipeline CI/CD desacoplado que
-despliega infraestructura en AWS con Terraform y una aplicación sobre Kubernetes
-(EKS), orquestado con GitHub Actions: `terraform plan` comentado en cada Pull
-Request, `apply` automático al hacer merge y estado remoto en S3 + DynamoDB con
-*state locking*.
-> *Mi parte:* el clúster **EKS** y la app de demostración (escalada en varios
-> pods tras un Network Load Balancer) que sirve para validar el pipeline y
-> visualizar el cambio de nodo/pod en cada despliegue.
+**🎓 [DRACS Hybrid](https://github.com/DRAC-QUEENS/AWS)** · Terraform, AWS, Packer, WireGuard
+Proyecto final de ASIX, en grupo. Infraestructura híbrida que sirve GLPI en alta
+disponibilidad: Auto Scaling en dos zonas, RDS, EFS y balanceo con TLS, unida a
+la red on-premise por VPN.
+> *Mi parte:* diseñé y desarrollé toda la infraestructura de AWS en Terraform.
 
-**🎓 DRACS Hybrid — Infraestructura en AWS** — [DRAC-QUEENS/AWS](https://github.com/DRAC-QUEENS/AWS)
-Trabajo Final de Grado (grupal): infraestructura híbrida on-premise + cloud. La
-parte de AWS, escrita íntegramente en Terraform, despliega **GLPI** (ticketing e
-inventario) sobre un **Auto Scaling Group multi-AZ**, con base de datos en **RDS
-(MariaDB)** y ficheros compartidos en **EFS**, expuesto con TLS a través de
-**NLB + ALB** y accesible desde la red on-premise mediante una **VPN WireGuard**.
-Incluye imágenes base construidas con **Packer**, segmentación de red
-pública/privada y copias de seguridad automatizadas.
-> *Mi parte:* diseñé y desarrollé toda la infraestructura de AWS en Terraform
-> (red, alta disponibilidad y balanceo, cómputo, seguridad y backups).
+**☁️ [CI/CD con Terraform y GitHub Actions](https://github.com/Proyecto-Cloud/CI-CD-amb-Terraform-i-GitHub-Actions)** · EKS, Docker, GitHub Actions
+Trabajo en grupo. El `terraform plan` sale comentado en cada Pull Request y el
+`apply` se lanza al hacer merge, con estado remoto y bloqueo.
+> *Mi parte:* el clúster EKS y la app de demostración que valida el pipeline.
 
-**📚 Ejercicios de Cloud** — [joel-ss/optcloud](https://github.com/joel-ss/optcloud)
-Colección de ejercicios prácticos de la asignatura de Cloud, resueltos casi por
-completo con Terraform (HCL): provisión de recursos en AWS y práctica de
-infraestructura como código.
+**🧠 [El meu dia amb EM](https://github.com/elorixd/El-meu-dia-amb-EM)** · Python, FastAPI, Kotlin
+Prototipo para la hackathon BitsxLaMarató 2026: una app que ayuda a personas con
+esclerosis múltiple a anticipar los días de fatiga alta y explica el motivo de
+cada predicción. Usa datos sintéticos.
+> *Mi parte:* backend de predicción y varias pantallas de la app Android.
+
+**🎮 [Generador visual de NG-FIB](https://github.com/NGFIB/generador)** · JavaScript, Python · [Pruébalo](https://ngfib.github.io/generador/)
+Herramienta web para que el equipo cree sus imágenes a partir de plantillas, sin
+instalar nada.
+
+**📚 [Ejercicios de Cloud](https://github.com/joel-ss/optcloud)** · Terraform, AWS, Bash
+Mis prácticas de infraestructura como código.
 
 ---
 
-### 📫 Dónde encontrarme
+### 🛠️ Tecnologías
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joel-sanchez-simon/)
+**Cloud e IaC**<br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Packer](https://img.shields.io/badge/Packer-02A8EF?style=for-the-badge&logo=packer&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-<!--![Estadísticas](https://github-readme-stats.vercel.app/api?username=joel-ss&show_icons=true&theme=default)
--->
+**Sistemas**<br>
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 📫 Contacto
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/joel-sanchez-simon/)
